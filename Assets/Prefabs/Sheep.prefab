@@ -181,4 +181,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Click
   _deathParticle: {fileID: 5709672696658893245, guid: 895e6ddb97fc40e4c88f2034ae5d89a5, type: 3}
-  _effectLifeTime: 3
+  _effectLifeTime: 2

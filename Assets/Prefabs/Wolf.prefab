@@ -181,4 +181,4 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ClickOnSheep
   _deathParticle: {fileID: 881046565576802397, guid: b5dd601450c2b0641aa473843cda7b57, type: 3}
-  _effectLifeTime: 3
+  _effectLifeTime: 2
